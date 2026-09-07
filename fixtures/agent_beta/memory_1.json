@@ -1,0 +1,9 @@
+{
+  "id": "b7c8d9e0-f1a2-3b4c-5d6e-7f8a9b0c1d2e",
+  "timestamp": "2023-10-27T11:15:00Z",
+  "content": {
+    "event": "system_log",
+    "level": "info",
+    "message": "Agent started task: summarize news"
+  }
+}

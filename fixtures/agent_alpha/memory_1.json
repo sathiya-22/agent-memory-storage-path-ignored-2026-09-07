@@ -1,0 +1,8 @@
+{
+  "id": "f8a7e3b2-c1d0-4e5f-9a8b-7c6d5e4a3b2c",
+  "timestamp": "2023-10-27T10:00:00Z",
+  "content": {
+    "event": "user_query",
+    "content": "What is the capital of France?"
+  }
+}

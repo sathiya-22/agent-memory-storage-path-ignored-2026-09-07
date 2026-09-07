@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  memory-proxy:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      # Mount a local directory to persist agent memory outside the container
+      - ./agent_memory_data:/data
+    environment:
+      # Although --path is set in Dockerfile CMD, this makes it explicit and easily overridable
+      # The CMD in Dockerfile is ['./memory-proxy', '--path', '/data']
+      # So /data inside the container maps to ./agent_memory_data on the host.
+      # No need to explicitly set an environment variable for the path here
+      # as it's handled by the CMD argument.
+      # If you wanted to override the path *inside* the container, you could
+      # change the CMD or define a variable here that the Go app reads.
+      # For this setup, the volume mount is the primary mechanism.
+      # Example if the Go app read an env var:
+      # - MEMORY_STORAGE_PATH=/data
+    restart: always
