@@ -1,0 +1,1 @@
+- 2026-12-30: Added automated unit and integration tests covering core HTTP endpoints, memory storage configuration paths, and CRUD operations.
